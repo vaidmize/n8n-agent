@@ -3,10 +3,10 @@
   "private": true,
   "version": "1.0.0",
   "engines": {
-    "node": "22.x"
+    "node": "22.22.0"
   },
   "scripts": {
-    "start": "n8n start"
+    "start": "n8n start --port 10000"
   },
   "dependencies": {
     "n8n": "latest"
